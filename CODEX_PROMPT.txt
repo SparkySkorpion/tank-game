@@ -1,0 +1,27 @@
+This is a React + Three.js browser tank game. Please run it, fix any build/runtime errors, and make it stable first. Do not add new tanks until the game is stable.
+
+Priorities:
+1. Fix crashes, console spam, memory leaks, and audio bugs.
+2. Refactor the huge src/App.jsx into smaller files.
+3. Improve graphics, tank models, sound, bots, UI, and combat feel.
+4. Keep all existing tanks and mechanics.
+5. Make small safe commits and explain what changed.
+
+Current game features:
+- 7v7 tank battle
+- first team to 30 kills wins
+- garage tank selection
+- tiers II-IV
+- tank roles: light, medium, heavy, tank destroyer, autoloader, HE support
+- armor penetration, ricochets, overpenetration, HE splash/no-damage/penetration behavior
+- modules/crew damage: tracks, engine, gun, driver, commander, loader, ammo rack
+- bots with role-based behavior
+- minimap, kill feed, battle results, medals
+- procedural low-poly tanks
+
+Important constraints:
+- Keep it browser-playable.
+- Do not turn it into server multiplayer yet.
+- Do not remove existing tanks.
+- Do not remove existing combat mechanics unless replacing them with a better version.
+- Prefer small reviewable changes.
